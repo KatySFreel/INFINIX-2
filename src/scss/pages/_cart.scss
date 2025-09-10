@@ -1,0 +1,71 @@
+.cart {
+  padding-top: 114px;
+  padding-bottom: 211px;
+  overflow: hidden;
+  position: relative;
+
+  @include xxl {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+
+  @include lg {
+    padding-top: 20px;
+    padding-bottom: 88px;
+
+  }
+
+  .cart__title:after {
+    @include lg {
+      background: #fff;
+      box-shadow: none;
+    }
+  }
+}
+
+.cart__wrapper {
+  position: relative;
+  z-index: 1;
+
+  h1 {
+    display: none;
+    color: #FFF;
+    font-family: 'Spoiler', sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    line-height: 100%;
+    margin-bottom: 30px;
+
+    @include lg {
+      display: flex;
+      flex-direction: column;
+    }
+
+    span {
+      font-family: 'EnSpoilerBold', sans-serif;
+      font-size: 80px;
+      font-weight: 700;
+      line-height: 80%;
+    }
+  }
+}
+
+.cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart__btn {
+  width: 234px;
+  margin-right: auto;
+  margin-top: 42px;
+  margin-left: 60px;
+  font-size: 28px;
+
+  @include lg {
+    width: 90%;
+    margin-right: 30px;
+    margin-left: 0;
+  }
+}

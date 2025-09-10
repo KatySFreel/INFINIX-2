@@ -1,0 +1,178 @@
+<header class="header">
+  <div class="header__container">
+    <button type="button" class="burger btn-reset">
+      <svg class="burger__svg" width="24" height="18" viewBox="0 0 24 18">
+        <use href="img/svg/sprite.svg#burger" x="0" y="0"></use>
+      </svg>
+    </button>
+
+    <a href="/" class="logo">
+      <svg class="logo-svg" viewBox="0 0 143 36" width="143" height="36">
+        <use href="img/svg/sprite.svg#logo" x="0" y="0"></use>
+      </svg>
+    </a>
+
+    <nav class="nav">
+      <ul class="header-menu list-reset">
+        <li class="header-menu__item header-menu__item--has-submenu">
+          <a class="header-menu__link" href="#">
+            מוצרים שלנו
+          </a>
+          <div class="submenu">
+            <div class="container">
+              <div class="submenu__wrapper">
+                <div class="submenu__image">
+                  <picture>
+                    <source
+                        srcset="
+      img/index/menu-product.webp 1x,
+      img/index/menu-product@2x.webp 2x
+    "
+                        type="image/webp"
+                    >
+                    <source
+                        srcset="
+      img/index/menu-product.jpg 1x,
+      img/index/menu-product@2x.jpg 2x
+    "
+                        type="image/jpg"
+                    >
+                    <img
+                        src="img/index/menu-product.jpg"
+                        alt="Menu Product"
+                        loading="lazy"
+                        width="auto"
+                        height="auto"
+                    >
+                  </picture>
+                </div>
+
+                <div class="submenu__group">
+                  <p class="submenu__title">מכשירי דגל שלנו</p>
+                  <ul class="submenu__list list-reset">
+                    <li><a href="#">HOT 60 Pro</a></li>
+                    <li><a href="#">NOTE 50 Pro</a></li>
+                    <li><a href="#">NOTE 50 Pro</a></li>
+                  </ul>
+                </div>
+
+                <div class="submenu__group">
+                  <p class="submenu__title">מכשירים נוספים</p>
+                  <ul class="submenu__list list-reset">
+                    <li><a href="#">ZERO Family</a></li>
+                    <li><a href="#">GT Series</a></li>
+                    <li><a href="#">NOTE Series</a></li>
+                    <li><a href="#">HOT Series</a></li>
+                    <li><a href="#">Smart Series</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="header-menu__item">
+          <a class="header-menu__link" href="/about.html">
+            אודות
+          </a>
+        </li>
+        <li class="header-menu__item">
+          <a class="header-menu__link" href="">
+            מה אומרים עלינו
+          </a>
+        </li>
+        <li class="header-menu__item">
+          <a class="header-menu__link" href="">
+            שירות ותמיכה
+          </a>
+        </li>
+        <li class="header-menu__item">
+          <a class="header-menu__link" href="/branches.html">
+            צור קשר
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <nav class="mobile-menu" hidden>
+      <div class="mobile-menu__inner">
+        <div class="mobile-menu__top">
+          <button class="mobile-menu__close btn-reset" aria-label="Закрыть меню">
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <use href="img/svg/sprite.svg#close"></use>
+            </svg>
+          </button>
+
+          <a href="/" class="logo">
+            <svg class="logo-svg" viewBox="0 0 143 36" width="143" height="36">
+              <use href="img/svg/sprite.svg#logo" x="0" y="0"></use>
+            </svg>
+          </a>
+        </div>
+
+        <div class="mobile-menu__content">
+          <ul class="mobile-menu__list list-reset">
+            <li class="mobile-menu__item mobile-menu__item--has-submenu">
+              <div class="mobile-menu__item-wrap">
+                <svg class="item-svg" width="22" height="22" viewBox="0 0 22 22">
+                  <use href="img/svg/sprite.svg#arrow-mini" x="0" y="0"></use>
+                </svg>
+
+                <a href="#" class="mobile-menu__link js-submenu-toggle">מוצרים שלנו</a>
+              </div>
+
+              <div class="mobile-submenu">
+                <div class="submenu__group">
+                  <p class="submenu__title">מכשירי דגל שלנו</p>
+                  <ul class="submenu__list list-reset">
+                    <li><a href="#">HOT 60 Pro</a></li>
+                    <li><a href="#">NOTE 50 Pro</a></li>
+                    <li><a href="#">NOTE 50 Pro</a></li>
+                  </ul>
+                </div>
+
+                <div class="submenu__group">
+                  <p class="submenu__title">מכשירים נוספים</p>
+                  <ul class="submenu__list list-reset">
+                    <li><a href="#">ZERO Family</a></li>
+                    <li><a href="#">GT Series</a></li>
+                    <li><a href="#">NOTE Series</a></li>
+                    <li><a href="#">HOT Series</a></li>
+                    <li><a href="#">Smart Series</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">אודות</a></li>
+            <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">מה אומרים עלינו</a></li>
+            <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">שירות ותמיכה</a></li>
+            <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">צור קשר</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="header-content">
+      <button class="btn-reset header-content__btn">
+        <svg viewBox="0 0 32 32" width="32" height="32">
+          <use href="img/svg/sprite.svg#login" x="0" y="0"></use>
+        </svg>
+      </button>
+
+      <button class="btn-reset header-content__btn">
+        <svg viewBox="0 0 32 32" width="32" height="32">
+          <use href="img/svg/sprite.svg#basket" x="0" y="0"></use>
+        </svg>
+
+        <span data-value="">
+          5
+        </span>
+      </button>
+
+      <a href="#" class="login-btn header-content__btn">
+        <svg viewBox="0 0 32 32" width="32" height="32">
+          <use href="img/svg/sprite.svg#search" x="0" y="0"></use>
+        </svg>
+      </a>
+    </nav>
+  </div>
+</header>

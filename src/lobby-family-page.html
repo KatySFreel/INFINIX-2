@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+
+@include('partials/head.html')
+
+<body class="page__body">
+  <div class="site-container">
+    @include('partials/header.html')
+    <main class="main">
+      <section class="family-offer family-offer-1 top-section top-section--green">
+        <div class="container">
+          <div class="family-offer__wrapper">
+            <h1>
+              משפחת
+              <span>
+                ZERO
+              </span>
+            </h1>
+            <picture>
+              <!-- WebP -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/lobby-family-page/start-screen-lg@1x.webp 1x,
+      img/lobby-family-page/start-screen-lg@2x.webp 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+              <source
+                  type="image/webp"
+                  srcset="
+      img/lobby-family-page/start-screen@1x.webp 1x,
+      img/lobby-family-page/start-screen@2x.webp 2x
+    "
+              >
+
+              <!-- JPG fallback -->
+              <source
+                  srcset="
+      img/lobby-family-page/start-screen-lg@1x.jpg 1x,
+      img/lobby-family-page/start-screen-lg@2x.jpg 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+              <img
+                  loading="lazy"
+                  src="img/lobby-family-page/start-screen@2x.jpg"
+                  srcset="
+      img/lobby-family-page/start-screen@1x.jpg 1x,
+      img/lobby-family-page/start-screen@2x.jpg 2x
+    "
+                  class="image family-offer__img"
+                  width="1920"
+                  height="1020"
+              >
+            </picture>
+
+            <div class="family-offer__title title title--green">
+              <h2>
+                ZERO 40
+              </h2>
+            </div>
+
+            <div class="family-offer__desc">
+              <p>
+                מיועד למי שמחפש את השילוב המושלם בין עיצוב דק, ביצועים חזקים ומסך מרהיב במחיר הכי משתלם שיש<br>
+                מכשיר דק במיוחד (6.6 מ״מ) עם מסך AMOLED בגודל 6.78 אינץ׳, ברזולוציית 1.5K וקצב רענון
+              </p>
+            </div>
+
+            <a href="#" class="skew-button skew-button--black family-offer__btn">
+              <span class="skew-button__text">הזמינו עכשיו</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="family-offer family-offer-2">
+        <div class="container">
+          <div class="family-offer__wrapper family-offer__wrapper--left">
+            <picture>
+              <!-- WebP (мобильная версия) -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/lobby-family-page/start-screen-2-lg@1x.webp 1x,
+      img/lobby-family-page/start-screen-2-lg@2x.webp 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+
+              <!-- WebP (десктоп версия) -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/lobby-family-page/start-screen-2@1x.webp 1x,
+      img/lobby-family-page/start-screen-2@2x.webp 2x
+    "
+              >
+
+              <!-- JPG fallback (мобильная версия) -->
+              <source
+                  srcset="
+      img/lobby-family-page/start-screen-2-lg@1x.jpg 1x,
+      img/lobby-family-page/start-screen-2-lg@2x.jpg 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+
+              <!-- Fallback img -->
+              <img
+                  loading="lazy"
+                  src="img/lobby-family-page/start-screen-2@2x.jpg"
+                  srcset="
+      img/lobby-family-page/start-screen-2@1x.jpg 1x,
+      img/lobby-family-page/start-screen-2@2x.jpg 2x
+    "
+                  class="image family-offer__img"
+                  width="1920"
+                  height="1020"
+              >
+            </picture>
+
+            <div class="family-offer__title title title--pink">
+              <h2>
+                ZERO 40 5G
+              </h2>
+            </div>
+
+            <div class="family-offer__desc">
+              <p>
+                מיועד למי שמחפש את השילוב המושלם בין עיצוב דק, ביצועים חזקים ומסך מרהיב במחיר הכי משתלם שיש<br>
+                מכשיר דק במיוחד (6.6 מ״מ) עם מסך AMOLED בגודל 6.78 אינץ׳, ברזולוציית 1.5K וקצב רענון
+              </p>
+            </div>
+
+            <a href="#" class="skew-button skew-button--black family-offer__btn">
+              <span class="skew-button__text">הזמינו עכשיו</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="family-offer family-offer-3 bottom-section bottom-section--green">
+        <div class="container">
+          <div class="family-offer__wrapper">
+            <picture>
+              <!-- WebP (мобильная версия) -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/lobby-family-page/start-screen-3-lg@1x.webp 1x,
+      img/lobby-family-page/start-screen-3-lg@2x.webp 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+
+              <!-- WebP (десктоп) -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/lobby-family-page/start-screen-3@1x.webp 1x,
+      img/lobby-family-page/start-screen-3@2x.webp 2x
+    "
+              >
+
+              <!-- JPG fallback (мобильная версия) -->
+              <source
+                  srcset="
+      img/lobby-family-page/start-screen-3-lg@1x.jpg 1x,
+      img/lobby-family-page/start-screen-3-lg@2x.jpg 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+
+              <!-- Fallback <img> -->
+              <img
+                  loading="lazy"
+                  src="img/lobby-family-page/start-screen-3@2x.jpg"
+                  srcset="
+      img/lobby-family-page/start-screen-3@1x.jpg 1x,
+      img/lobby-family-page/start-screen-3@2x.jpg 2x
+    "
+                  class="image family-offer__img"
+                  width="1920"
+                  height="1020"
+              >
+            </picture>
+
+            <div class="family-offer__title title title--cyan">
+              <h2>
+                ZERO FLIP
+              </h2>
+            </div>
+
+            <div class="family-offer__desc">
+              <p>
+                מיועד למי שמחפש את השילוב המושלם בין עיצוב דק, ביצועים חזקים ומסך מרהיב במחיר הכי משתלם שיש<br>
+                מכשיר דק במיוחד (6.6 מ״מ) עם מסך AMOLED בגודל 6.78 אינץ׳, ברזולוציית 1.5K וקצב רענון
+              </p>
+            </div>
+
+            <a href="#" class="skew-button skew-button--black family-offer__btn">
+              <span class="skew-button__text">הזמינו עכשיו</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    @include('partials/footer.html')
+  </div>
+</body>
+
+</html>

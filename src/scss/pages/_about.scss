@@ -1,0 +1,93 @@
+.about {
+  padding-top: 157px;
+  padding-bottom: 151px;
+  overflow: hidden;
+  position: relative;
+
+  &:after {
+    background: radial-gradient(50% 50% at 50% 50%, rgba(107, 237, 205, 0.30) 0%, rgba(0, 0, 0, 0.00) 100%);
+    top: -20%;
+  }
+
+  @include xxl {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+
+  @include lg {
+    padding-top: 20px;
+    padding-bottom: 88px;
+
+    &:before {
+      display: block;
+    }
+  }
+
+  .about__title:after {
+    @include lg {
+      background: #fff;
+      box-shadow: none;
+    }
+  }
+}
+
+.about__wrapper {
+  h1 {
+    display: none;
+    color: #FFF;
+    font-family: 'Spoiler', sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    line-height: 100%;
+    margin-bottom: 30px;
+
+    @include lg {
+      display: flex;
+      flex-direction: column;
+    }
+
+    span {
+      font-family: 'EnSpoilerBold', sans-serif;
+      font-size: 80px;
+      font-weight: 700;
+      line-height: 80%;
+    }
+  }
+}
+
+.about__img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+
+  @include lg {
+    display: none;
+  }
+}
+
+.about__desc {
+  max-width: 487px;
+  color: #FFF;
+  font-family: 'SpoilerLight', sans-serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 140%;
+  margin-top: 40px;
+
+  @include lg {
+    margin-top: 27px;
+    font-size: 25px;
+    line-height: 25px;
+  }
+}
+
+
+.about__btn {
+  width: 281px;
+
+  @include lg {
+    width: 90%;
+    margin-right: 20px;
+  }
+}

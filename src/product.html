@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+
+@include('partials/head.html')
+
+<body class="page__body">
+  <div class="site-container">
+    @include('partials/header.html')
+    <main class="main">
+      <section class="product product-1 top-section top-section--orange bottom-section bottom-section--orange">
+        <div class="container">
+          <div class="product__wrapper">
+            <div class="title product__title title--orange" id="productTitle">
+              <div class="title__wrapper">
+                <h2>HOT 60 PRO</h2>
+              </div>
+
+              <div class="product__title--mob">
+                <h2>
+                   Infinix Zero 40
+                  <span>
+                    256GB + 8GB RAM
+                  </span>
+                </h2>
+              </div>
+            </div>
+
+            <!-- Картинка -->
+            <picture>
+              <source type="image/webp" srcset="img/product/product-lg@1x.webp 1x, img/product/product-lg@2x.webp 2x" media="(max-width: 1024px)">
+              <source type="image/webp" srcset="img/product/product@1x.webp 1x, img/product/product@2x.webp 2x">
+              <source srcset="img/product/product-lg@1x.jpg 1x, img/product/product-lg@2x.jpg 2x" media="(max-width: 1024px)">
+              <img loading="lazy" src="img/product/product@2x.jpg" srcset="img/product/product@1x.jpg 1x, img/product/product@2x.jpg 2x" class="image product__img" width="1920" height="1020">
+            </picture>
+
+            <div class="product__desc">
+              <p>
+                עיצוב ביצועים של מסגרת מתכת עמידה במיוחד ArmorAlloy™ מצלמת פריסקופ 100X | מצלמת SONY IMX896 OIS Night Master
+                טעינה משולבת FastCharge3.0 100W | טעינה אלחוטית MagCharge 50W
+              </p>
+            </div>
+
+            <div class="product__center">
+              <!-- Выбор цвета -->
+              <div class="product__colors">
+                <p class="product__colors-text">
+                  קיים בצבעים
+                </p>
+
+                <div class="colors">
+                  <div class="color color--orange active" data-class="title--orange"></div>
+                  <div class="color color--pink" data-class="title--pink"></div>
+                  <div class="color color--cyan" data-class="title--cyan"></div>
+                  <div class="color color--blue" data-class="title--blue"></div>
+                </div>
+              </div>
+
+              <!-- Выбор памяти -->
+              <div class="product__memory">
+                <button type="button" class="memory-btn js-memory-btn btn-reset active">8GB/128GB</button>
+                <button type="button" class="memory-btn js-memory-btn btn-reset">8GB/256GB</button>
+              </div>
+
+              <button type="button" class="memory-btn memory-btn--reset btn-reset">נקי</button>
+
+              <!-- Цена -->
+              <div class="price product__price">
+                <div class="price-new">
+                  <span class="value">1,450</span>
+                  <strong class="current">₪</strong>
+                </div>
+
+                <p class="price-separator">במקום</p>
+
+                <div class="price-old">
+                  <span class="value">1,700</span>
+                  <strong class="current">₪</strong>
+                </div>
+
+                <div class="product__quantity">
+                  <label for="product-qty">כמות</label>
+                  <input type="number" id="product-qty" min="1" value="1">
+                </div>
+              </div>
+
+              <button type="button" class="product__add-to-cart btn-reset skew-button skew-button--gold">
+                <span class="skew-button__text">הוספת לסל</span>
+
+                <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                  <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+                </svg>
+              </button>
+
+              <!-- Табы -->
+              <div class="product__bottom">
+                <div class="tabs product__tabs">
+                  <button class="tab btn-reset skew-button active" data-tab="overview">
+                    <span class="skew-button__text">פרטים כלליים</span>
+                  </button>
+                  <button class="tab btn-reset skew-button" data-tab="specs">
+                    <span class="skew-button__text">מפרט טכני</span>
+                  </button>
+                  <button class="tab btn-reset skew-button" data-tab="more">
+                    <span class="skew-button__text">מידע נוסף</span>
+                  </button>
+                </div>
+
+                <!-- Табы контент -->
+                <div class="tabs__content">
+                  <div class="tab-content tab-content--column active" id="overview">
+                    <p>
+                      לורם איפסום דולור סיט אמט, קונסקטורר אדיפיסינג אלית קולורס מונפרד אדנדום סילקוף, מרגשי ומרגשח. עמחליף קולורס מונפרד אדנדום סילקוף, מרגשי ומרגשח. עמחליף קולורס מונפרד אדנדום סילקוף, מרגשי ומרגשח. עמחליף קוואזי במר מודוף. אודיפו בלאסטיק מונופץ קליר, בנפת נפקט למסון בלרק - וענוף לפרומי בלוף קינץ תתיח לרעח.
+                    </p>
+                  </div>
+                  <div class="tab-content" id="specs">
+                    <p>
+                      אודיפו בלאסטיק מונופץ קליר, בנפת נפקט למסון בלרק - וענוף לפרומי בלוף קינץ תתיח לרעח.
+                    </p>
+                  </div>
+                  <div class="tab-content" id="more">
+                    <p>
+                      עמחליף קולורס מונפרד אדנדום סילקוף, מרגשי ומרגשח. עמחליף קולורס מונפרד אדנדום סילקוף, מרגשי ומרגשח.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    @include('partials/footer.html')
+  </div>
+</body>
+
+</html>

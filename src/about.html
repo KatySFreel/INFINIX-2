@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+
+@include('partials/head.html')
+
+<body class="page__body">
+  <div class="site-container">
+    @include('partials/header.html')
+    <main class="main">
+      <section class="about about-1 top-section top-section--green bottom-section bottom-section--green">
+        <div class="container">
+          <div class="about__wrapper">
+            <picture>
+              <!-- WebP (мобильная версия) -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/about/about-lg@1x.webp 1x,
+      img/about/about-lg@2x.webp 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+
+              <!-- WebP (десктоп) -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/about/about@1x.webp 1x,
+      img/about/about@2x.webp 2x
+    "
+              >
+
+              <!-- JPG fallback (мобильная версия) -->
+              <source
+                  srcset="
+      img/about/about-lg@1x.jpg 1x,
+      img/about/about-lg@2x.jpg 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+
+              <!-- Fallback <img> -->
+              <img
+                  loading="lazy"
+                  src="img/about/about@2x.jpg"
+                  srcset="
+      img/about/about@1x.jpg 1x,
+      img/about/about@2x.jpg 2x
+    "
+                  class="image about__img"
+                  width="1920"
+                  height="1020"
+              >
+            </picture>
+
+            <div class="title title--green">
+              <div class="title__wrapper">
+                <svg class="title__icon" width="42" height="42" viewBox="0 0 42 42">
+                  <use href="img/svg/sprite.svg#about" x="0" y="0"></use>
+                </svg>
+
+                <h2>
+                  אודות
+                </h2>
+              </div>
+            </div>
+
+            <div class="about__desc">
+              <p>
+                לורם איפסום דולור סיט אמט, קונסקטורר אדיפיסינג אלית ושבעגט ליבם סולגק. בראיט ולחת צורק מונחף, בגורמי מגמש. תרבנך וסתעד לכנו סתשם השמה - לתכי מורגם בורק? לתיג ישבעס.<br><br>קולהע צופעט למרקוח איבן איף, ברומץ כלרשט מיחוצים. קלאצי גולר מונפרר סוברט לורם שבצק יהול, לכנוץ בעריר גק ליץ, ושבעגט ליבם סולגק. בראיט ולחת צורק מונחף, בגורמי מגמש. תרבנך וסתעד לכנו סתשם השמה - לתכי מורגם בורק? לתיג ישבעס.<br><br>הועניב היושבב שערש שמחויט - שלושע ותלברו חשלו שעותלשך וחאית נובש ערששף. זותה מנק הבקיץ אפאח דלאמת יבש, כאנה ניצאחו נמרגי שהכים תוק, הדש שנרא אנה ניצאחו נמרגי שהכים תוק, הדש שנרא התידם הכייר
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    @include('partials/footer.html')
+  </div>
+</body>
+
+</html>

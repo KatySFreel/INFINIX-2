@@ -1,0 +1,15 @@
+//Spoiler
+@include font-face("SpoilerBlack", "../fonts/SpoilerBlack", 900, normal, U+0590-05FF);
+@include font-face("SpoilerBold", "../fonts/SpoilerBold", 800, normal, U+0590-05FF);
+@include font-face("SpoilerRegular", "../fonts/SpoilerRegular", 400, normal, U+0590-05FF);
+@include font-face("SpoilerLight", "../fonts/SpoilerLight", 300, normal, U+0590-05FF);
+
+//EnSpoiler
+@include font-face("EnSpoiler", "../fonts/EnSpoiler", 700, normal);
+@include font-face("EnSpoilerBold", "../fonts/EnSpoilerBold", 800, normal);
+
+//OpenSansHebrew
+@include font-face("OpenSansHebrewExtraBold", "../fonts/OpenSansHebrewExtraBold", 800, normal, U+0000-00FF);
+@include font-face("OpenSansHebrewBold", "../fonts/OpenSansHebrewBold", 700, normal, U+0000-00FF);
+@include font-face("OpenSansHebrewRegular", "../fonts/OpenSansHebrewRegular", 400, normal, U+0000-00FF);
+@include font-face("OpenSansHebrewLight", "../fonts/OpenSansHebrewLight", 300, normal, U+0000-00FF);

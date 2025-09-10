@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+
+@include('partials/head.html')
+
+<body class="page__body">
+  <div class="site-container">
+    @include('partials/header.html')
+    <main class="main">
+      <section class="payment payment-1 top-section top-section--blue bottom-section bottom-section--pink">
+        <div class="container">
+          <div class="payment__wrapper">
+            <div class="cards-list">
+              <div class="cart-card payment__card">
+                <div class="cart-card__image">
+                  <picture>
+                    <source
+                        srcset="
+      img/index/menu-product.webp 1x,
+      img/index/menu-product@2x.webp 2x
+    "
+                        type="image/webp"
+                    >
+                    <source
+                        srcset="
+      img/index/menu-product.jpg 1x,
+      img/index/menu-product@2x.jpg 2x
+    "
+                        type="image/jpg"
+                    >
+                    <img
+                        src="img/index/menu-product.jpg"
+                        alt="Menu Product"
+                        loading="lazy"
+                        width="auto"
+                        height="auto"
+                    >
+                  </picture>
+                </div>
+
+                <div class="cart-card__info">
+                  <h2 class="cart-card__title">GT 30 PRO</h2>
+
+                  <div class="cart-card__qty-group">
+                    <button type="button" class="cart-card__qty-btn btn-reset cart-card__btn--plus">
+                    <span class="cart-card__qty-icon">
+                      +
+                    </span>
+                    </button>
+
+                    <div class="cart-card__qty-val">
+                      <span>כמות</span>
+
+                      <div class="cart-card__qty-val-wrap">
+                        <input type="text" class="cart-card__qty input-reset" placeholder="1" readonly />
+                      </div>
+                    </div>
+
+                    <button type="button" class="cart-card__qty-btn btn-reset cart-card__btn--minus">
+                    <span class="cart-card__qty-icon">
+                      -
+                    </span>
+                    </button>
+                  </div>
+
+                  <div class="cart-card__prices">
+                    <div class="cart-card__line">
+                      <span class="cart-card__label">מחיר ליח׳</span>
+
+                      <div class="cart-card__wrap">
+                        <span class="cart-card__value">1,250</span>
+                        <strong class="cart-card__current">₪</strong>
+                      </div>
+                    </div>
+                    <div class="cart-card__line">
+                      <span class="cart-card__label total">סה״כ:</span>
+
+                      <div class="cart-card__wrap total">
+                        <span class="cart-card__value">1,250</span>
+                        <strong class="cart-card__current">₪</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="cart-card__controls">
+                    <button class="cart-card__btn btn-reset cart-card__btn--remove">
+                      <svg class="cart-card__btn-icon" width="36" height="36" viewBox="0 0 36 36">
+                        <use href="img/svg/sprite.svg#cart" x="0" y="0"></use>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="payment__title title title--pink">
+              <div class="title__wrapper">
+                <svg class="title__icon" width="42" height="42" viewBox="0 0 42 42">
+                  <use href="img/svg/sprite.svg#cart-icon" x="0" y="0"></use>
+                </svg>
+
+                <h2>
+                  פרטי חיוב
+                </h2>
+              </div>
+            </div>
+
+            <form class="checkout-form" dir="rtl">
+              <div class="checkout-form__grid">
+                <div class="checkout-form__field">
+                  <label for="first-name"><span>*</span> שם פרטי</label>
+                  <input type="text" id="first-name" name="first-name" required />
+                </div>
+
+                <div class="checkout-form__field">
+                  <label for="last-name"><span>*</span> שם משפחה</label>
+                  <input type="text" id="last-name" name="last-name" required />
+                </div>
+
+                <div class="checkout-form__field">
+                  <label for="phone"><span>*</span> מספר טלפון</label>
+                  <input type="tel" id="phone" name="phone" required />
+                </div>
+
+                <div class="checkout-form__field">
+                  <label for="email"><span>*</span> דואר אלקטרוני</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="checkout-form__field">
+                  <label for="city"><span>*</span> עיר</label>
+                  <input type="text" id="city" name="city" required />
+                </div>
+
+                <div class="checkout-form__field">
+                  <label for="address"><span>*</span> כתובת</label>
+                  <input type="text" id="address" name="address" required />
+                </div>
+
+                <div class="checkout-form__field">
+                  <label for="house-number">מס' בית</label>
+                  <input type="text" id="house-number" name="house-number" />
+                </div>
+
+                <div class="checkout-form__field">
+                  <label for="zip">מיקוד</label>
+                  <input type="text" id="zip" name="zip" />
+                </div>
+              </div>
+
+              <div class="checkout-form__submit">
+                <button type="submit" class="skew-button skew-button--black">
+                  <span class="skew-button__text">ספר לי על זה</span>
+
+                  <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                    <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+                  </svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    @include('partials/footer.html')
+  </div>
+</body>
+
+</html>

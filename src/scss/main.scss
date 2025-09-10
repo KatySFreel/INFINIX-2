@@ -1,0 +1,20 @@
+// базовые подключения
+@import "vars";
+@import "mixins";
+@import "fonts";
+@import "settings";
+
+// подключения компонентов
+@import "./components/header";
+@import "./components/footer";
+@import "./components/cart-card";
+
+// подключения страниц
+@import "./pages/index";
+@import "./pages/lobby-family-page";
+@import "./pages/about";
+@import "./pages/product";
+@import "./pages/branches";
+@import "./pages/payment";
+@import "./pages/cart";
+@import "./pages/template-page";

@@ -1,0 +1,113 @@
+.family-offer {
+  padding-top: 157px;
+  padding-bottom: 408px;
+  overflow: hidden;
+  position: relative;
+
+  @include xxl {
+    padding-top: 120px;
+    padding-bottom: 150px;
+  }
+
+  @include lg {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .family-offer__title:after {
+    @include lg {
+      background: #fff;
+      box-shadow: none;
+    }
+  }
+}
+
+.family-offer-2 {
+  .family-offer__img {
+    left: initial;
+    right: 0;
+  }
+}
+
+.family-offer-3 {
+  @include lg {
+    padding-bottom: 73px;
+  }
+}
+
+.family-offer__wrapper {
+  &--left {
+    padding-right: 60%;
+
+    @include lg {
+      padding-right: 0;
+    }
+  }
+
+  h1 {
+    display: none;
+    color: #FFF;
+    font-family: 'Spoiler', sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    line-height: 100%;
+    margin-bottom: 30px;
+
+    @include lg {
+      display: flex;
+      flex-direction: column;
+    }
+
+    span {
+      font-family: 'EnSpoilerBold', sans-serif;
+      font-size: 80px;
+      font-weight: 700;
+      line-height: 80%;
+    }
+  }
+}
+
+.family-offer__img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+
+  @include lg {
+    position: static;
+    max-width: calc(100% + 20px * 2);
+    margin-right: -20px;
+  }
+}
+
+.family-offer__title {
+  position: relative;
+  font-family: 'EnSpoilerBold', sans-serif;
+}
+
+.family-offer__desc {
+  margin-top: 73px;
+  max-width: 510px;
+  color: #FFF;
+  font-family: 'OpenSansHebrewBold', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 140%;
+  margin-bottom: 39px;
+
+  @include xxl {
+    margin-top: 40px;
+    margin-bottom: 30px;
+    font-size: 20px;
+  }
+}
+
+
+.family-offer__btn {
+  width: 281px;
+
+  @include lg {
+    width: 90%;
+    margin-right: 20px;
+  }
+}

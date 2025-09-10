@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+
+@include('partials/head.html')
+
+<body class="page__body">
+<div class="site-container">
+  @include('partials/header.html')
+  <main class="main">
+    <section class="offer">
+      <div class="container">
+        <div class="offer__wrapper">
+          <div class="offer__title">
+            <svg class="offer__title-svg" width="475" height="301" viewBox="0 0 475 301" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g filter="url(#filter0_d_0_1)">
+                <path d="M90.8523 86.0831C90.358 89.1687 88.8766 90.5138 86.4081 90.1184L66.6213 86.9489C64.7313 86.6461 63.9377 85.5498 64.2404 83.6598L65.6862 74.6342C66.0013 72.6671 67.1038 71.8349 68.9938 72.1377L75.4158 73.1664L79.7068 46.379L75.8697 45.883C73.9674 45.6574 73.1614 44.6382 73.4518 42.8254L74.7215 34.8991C75.0119 33.0863 75.9663 32.1908 77.5848 32.2127C85.08 32.3452 94.729 33.3567 106.532 35.2473C115.442 36.6746 121.512 38.9128 124.742 41.9621C128.288 45.2599 129.499 50.4187 128.375 57.4386L122.731 92.673C122.391 94.7944 121.257 95.7007 119.328 95.3917L107.757 93.5382C105.597 93.1922 104.687 91.9585 105.027 89.8371L110.476 55.8177C110.779 53.9277 110.61 52.6347 109.97 51.9388C109.336 51.2043 107.631 50.6146 104.853 50.1697L96.8114 48.8815L90.8523 86.0831ZM150.444 97.1122C150.104 99.2336 148.951 100.137 146.983 99.8217L135.123 97.9218C133.233 97.6191 132.458 96.407 132.798 94.2856L140.888 43.7772C141.191 41.8872 142.288 41.0936 144.178 41.3963L156.154 43.3147C158.044 43.6175 158.813 44.8681 158.46 47.0667L150.444 97.1122ZM181.864 78.409C181.518 80.569 180.362 81.4914 178.394 81.1763L166.534 79.2764C164.644 78.9737 163.872 77.7423 164.218 75.5824L168.602 48.2164C168.904 46.3264 170.001 45.5328 171.891 45.8355L183.867 47.754C185.757 48.0567 186.526 49.3073 186.174 51.5059L181.864 78.409ZM237.749 111.097C237.409 113.219 236.294 114.128 234.404 113.825L222.544 111.925C220.577 111.61 219.763 110.392 220.103 108.271L225.283 75.9289C225.765 72.9204 224.605 70.7764 221.804 69.4968C220.516 68.8949 217.827 68.2664 213.739 67.6115C209.226 66.8886 202.947 66.0806 194.901 65.1874C192.998 64.9618 192.192 63.9425 192.483 62.1297L193.808 53.8563C194.098 52.0435 195.098 51.1156 196.806 51.0727C202.09 50.9302 210.383 51.764 221.684 53.5743C230.71 55.0201 236.898 57.6333 240.248 61.4139C243.315 64.9909 244.304 70.1736 243.217 76.962L237.749 111.097ZM204.944 105.842C204.605 107.964 203.451 108.867 201.484 108.552L189.623 106.652C187.734 106.349 186.958 105.137 187.298 103.016L189.828 87.221C190.434 83.4411 191.96 79.9668 194.406 76.7982C195.112 75.8433 196.179 75.4801 197.607 75.7087L206.748 77.173C208.561 77.4634 209.328 78.4764 209.05 80.2121L204.944 105.842ZM301.654 71.4877L300.931 76.0004C300.703 77.4276 300.309 78.6502 299.75 79.6684L279.021 117.946C277.973 119.795 276.793 120.615 275.482 120.405L262.754 118.366C261.288 118.132 260.694 117.146 260.972 115.411C261.046 114.948 261.245 114.446 261.57 113.904L280.546 78.7878L253.528 74.4598C251.638 74.1571 250.85 73.0221 251.165 71.055L254.863 47.9704C255.209 45.8105 256.327 44.8818 258.217 45.1846L269.846 47.0474C271.813 47.3625 272.624 48.6 272.278 50.76L270.535 61.637L297.091 65.8908C300.64 66.4592 302.161 68.3249 301.654 71.4877ZM345.597 104.637C345.251 106.797 344.095 107.719 342.127 107.404L330.267 105.504C328.377 105.201 327.605 103.97 327.951 101.81L332.335 74.4439C332.637 72.554 333.734 71.7604 335.624 72.0631L347.6 73.9815C349.49 74.2843 350.259 75.5349 349.907 77.7334L345.597 104.637ZM404.595 94.9201C404.33 96.5787 403.426 97.4032 401.885 97.3936L396.779 97.4066L390.663 135.592C390.323 137.713 389.208 138.622 387.318 138.32L375.458 136.42C373.49 136.105 372.677 134.886 373.017 132.765L379.133 94.58L357.437 91.1046C355.547 90.8018 354.76 89.6669 355.075 87.6998L356.576 78.3271C356.879 76.4371 357.975 75.6435 359.865 75.9463L403.836 82.9897C405.572 83.2677 406.307 84.236 406.041 85.8946L404.595 94.9201Z" fill="white"/>
+              </g>
+              <g filter="url(#filter1_d_0_1)">
+                <path d="M298.489 172.899L332.571 216.443L303.928 212.2L282.194 184.278L253.074 204.665L224.432 200.422L270.089 168.692L236.269 125.06L264.426 129.231L286.365 157.435L315.887 136.856L344.166 141.045L298.489 172.899ZM16.4005 143.267C19.6773 143.753 21.8689 144.83 22.9753 146.499C24.0818 148.168 24.8667 147.908 23.9142 154.037C22.9616 160.165 19.4517 162.779 13.505 161.898C7.55789 161.017 4.99947 157.504 5.95199 151.375C6.46635 148.066 7.45449 145.704 9.01816 144.431C10.6009 143.036 13.0213 142.642 16.2983 143.128L16.4005 143.267ZM73.227 109.179C83.1789 110.654 89.9063 112.904 93.6329 116.09C97.6853 119.574 99.1914 125.064 98.0104 132.663L92.429 168.576C92.0861 170.782 90.943 171.742 89.0011 171.454L41.1821 164.369C39.2403 164.081 38.4409 162.834 38.7837 160.628L44.804 121.896L42.983 121.626C40.9007 121.443 40.0438 120.564 40.2533 119.216L41.7774 109.411C42.0631 107.572 43.2056 106.613 45.0639 106.637C53.1244 106.703 63.2748 107.705 73.227 109.179ZM156.543 121.148C164.068 122.263 169.582 124.333 172.982 127.219C177.259 130.862 178.905 136.247 177.819 143.234L172.065 180.25C171.722 182.456 170.58 183.415 168.517 183.11L156.501 181.329C154.438 181.023 153.638 179.777 153.981 177.57L158.992 145.334C159.525 141.902 158.673 139.394 156.417 137.931C155.178 137.121 152.545 136.479 148.54 135.886C146.962 135.652 143.04 135.322 136.634 135C134.552 134.817 133.715 133.815 134.001 131.977L135.353 123.275C135.658 121.314 136.558 120.318 138.071 120.166C142.976 119.764 149.019 120.033 156.543 121.148ZM415.667 159.539C427.682 161.319 434.819 164.132 437.236 167.751L437.255 167.628C439.653 171.369 440.348 176.488 439.339 182.984L436.252 202.839C435.205 209.581 432.481 214.319 428.224 216.948C423.583 219.646 417.49 220.498 407.66 219.042C397.829 217.585 390.641 215.894 386.079 214.09C384.214 213.312 383.415 212.064 383.663 210.471L384.901 202.504C385.206 200.543 386.31 199.828 388.354 200.257C392.788 201.29 398.594 202.276 405.998 203.373C410.731 204.074 413.682 204.261 415.093 203.968C417.009 203.625 418.246 202.053 418.646 199.479L421.79 179.255C422.056 177.539 421.398 176.187 419.915 175.34C418.88 174.811 416.976 174.278 414.184 173.865C411.393 173.451 408.947 173.214 407.108 173.067L405.735 181.892C405.8 182.277 406.164 182.331 407.014 182.457L411.019 183.05C412.596 183.284 413.313 184.269 413.065 185.862L411.979 192.848C411.674 194.809 410.065 195.574 407.152 195.142L392.224 192.931C390.161 192.626 388.845 192.304 388.296 191.847C387.279 191.195 386.901 189.634 387.244 187.428L391.321 161.198C391.587 159.482 392.73 158.523 394.607 158.425C400.278 157.886 403.651 157.759 415.667 159.539ZM357.894 150.979C365.418 152.094 370.932 154.165 374.333 157.051C378.609 160.694 380.255 166.079 379.169 173.065L373.416 210.082C373.074 212.288 371.931 213.247 369.868 212.941L357.852 211.161C355.789 210.856 354.99 209.609 355.332 207.403L360.343 175.167C360.876 171.735 360.024 169.227 357.769 167.764C356.529 166.953 353.897 166.312 349.892 165.718C348.314 165.485 344.392 165.155 337.985 164.833C335.903 164.649 335.065 163.647 335.351 161.809L336.704 153.106C337.008 151.145 337.908 150.15 339.421 149.998C344.326 149.596 350.369 149.864 357.894 150.979ZM70.9479 124.641C69.006 124.353 66.3169 124.08 62.983 123.962L58.7915 150.928L76.2687 153.518L79.7364 131.209C80.041 129.248 79.5224 127.792 78.3018 126.859C77.0811 125.926 74.5889 125.18 70.9479 124.641ZM28.0253 94.8337C31.3021 95.3192 32.6514 97.0235 32.1754 100.087L29.7362 115.777C28.6503 122.763 26.4531 129.711 22.8827 136.705C22.1496 138.226 21.167 138.958 19.9534 138.778L13.2781 137.79C12.3072 137.646 11.7119 136.68 11.5122 134.77C10.285 126.688 10.1578 119.521 11.1674 113.025L13.6055 97.3365C14.0818 94.2724 16.0099 93.0533 19.2867 93.5387L28.0253 94.8337ZM126.266 117.037C128.207 117.325 129.006 118.572 128.644 120.901L124.321 148.724C123.978 150.931 122.835 151.89 120.772 151.585L108.635 149.786C106.693 149.499 105.894 148.251 106.237 146.045L110.637 117.732C110.941 115.771 112.065 114.934 114.007 115.222L126.266 117.037ZM206.004 128.852C207.946 129.14 208.746 130.386 208.384 132.715L204.059 160.538C203.716 162.744 202.574 163.704 200.511 163.398L188.373 161.6C186.432 161.313 185.632 160.065 185.975 157.859L190.376 129.546C190.681 127.584 191.804 126.748 193.746 127.036L206.004 128.852ZM234.527 133.077C236.469 133.365 237.268 134.613 236.906 136.941L232.582 164.765C232.239 166.971 231.096 167.929 229.033 167.624L216.896 165.826C214.954 165.538 214.155 164.291 214.498 162.085L218.898 133.772C219.203 131.811 220.326 130.974 222.268 131.262L234.527 133.077Z" fill="url(#paint0_linear_0_1)"/>
+              </g>
+              <g filter="url(#filter2_d_0_1)">
+                <path d="M258.073 220.323H230.976C230.976 220.323 226.083 220.323 224.201 223.898V220.323H212.158V270.565H224.201V238.199C224.201 234.248 227.4 231.049 231.352 231.049H254.309C258.261 231.049 261.46 234.248 261.46 238.199V270.565H273.315V234.624C273.315 234.624 272.562 220.323 257.884 220.323" fill="white"/>
+                <path d="M58.0441 205.833H46.001V270.565H58.0441V205.833Z" fill="white"/>
+                <path d="M199.928 220.135H187.885V270.565H199.928V220.135Z" fill="white"/>
+                <path d="M297.778 220.323H285.735V270.565H297.778V220.323Z" fill="white"/>
+                <path d="M116.191 220.323H89.0938C89.0938 220.323 84.2013 220.323 82.3195 223.898V220.323H70.2764V270.565H82.3195V238.199C82.3195 234.248 85.5185 231.049 89.4701 231.049H112.427C116.379 231.049 119.578 234.248 119.578 238.199V270.565H131.433V234.624C131.433 234.624 130.68 220.323 116.003 220.323" fill="white"/>
+                <path d="M199.928 200.188H187.885V210.726H199.928V200.188Z" fill="white"/>
+                <path d="M297.778 200.188H285.735V210.726H297.778V200.188Z" fill="white"/>
+                <path d="M370.601 220.323H355.547L338.047 237.823L320.735 220.323H305.681L330.52 245.538L305.681 270.565H320.923L338.047 253.065L355.359 270.565H370.601L345.762 245.538L370.601 220.323Z" fill="white"/>
+                <path d="M161.163 211.855C161.916 211.102 162.857 210.538 164.174 210.538H177.722V200H166.996C166.996 200 165.303 200 163.045 200H162.857C158.34 200 154.201 201.694 151.566 204.516C149.308 206.962 148.179 210.161 148.179 212.796V219.946H132.561C132.561 219.946 136.889 221.452 139.899 230.672H148.367V270.189H160.222V230.672H177.722V219.946H160.222V215.618C160.222 215.242 160.222 215.054 160.222 214.678V214.489C160.222 213.737 160.598 212.796 160.975 212.231C160.975 212.043 161.163 211.855 161.351 211.667" fill="white"/>
+              </g>
+              <defs>
+                <filter id="filter0_d_0_1" x="53.7861" y="0.852356" width="384.915" height="164.08" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                  <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                  <feOffset dx="10" dy="5"/>
+                  <feGaussianBlur stdDeviation="10"/>
+                  <feComposite in2="hardAlpha" operator="out"/>
+                  <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.120192 0 0 0 0 0.912019 0 0 0 0.5 0"/>
+                  <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+                  <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+                </filter>
+                <filter id="filter1_d_0_1" x="0.757812" y="93.4354" width="474.029" height="166.311" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                  <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                  <feOffset dx="15" dy="20"/>
+                  <feGaussianBlur stdDeviation="10"/>
+                  <feComposite in2="hardAlpha" operator="out"/>
+                  <feColorMatrix type="matrix" values="0 0 0 0 0.990385 0 0 0 0 0.061899 0 0 0 0 0.061899 0 0 0 0.3 0"/>
+                  <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+                  <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+                </filter>
+                <filter id="filter2_d_0_1" x="16.001" y="170" width="384.6" height="130.565" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                  <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                  <feOffset/>
+                  <feGaussianBlur stdDeviation="15"/>
+                  <feComposite in2="hardAlpha" operator="out"/>
+                  <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.120192 0 0 0 0 0.912019 0 0 0 1 0"/>
+                  <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+                  <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+                </filter>
+                <linearGradient id="paint0_linear_0_1" x1="8.75664" y1="128.903" x2="437.664" y2="194.016" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#E95C39"/>
+                  <stop offset="1" stop-color="#E4D08D"/>
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <svg class="offer__logo" width="196" height="90" viewBox="0 0 196 90">
+              <use href="img/svg/sprite.svg#logo-2" x="0" y="0"></use>
+            </svg>
+
+            <p>
+              מכשירי פרימיום
+            </p>
+
+            <p>
+              במחיר מינימום
+            </p>
+          </div>
+
+          <div class="offer__desc">
+            <p>
+              ענקית המובייל אינפיניקס נוחתת בישראל, עם נבחרת הסמארטפונים המשתלמת ביותר
+            </p>
+          </div>
+
+          <a href="#" class="skew-button offer__btn">
+            <span class="skew-button__text">בא לי אחד כזה</span>
+
+            <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+              <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-2">
+      <picture>
+        <!-- WebP (мобильная версия) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/section-2-lg@1x.webp 1x,
+      img/index/section-2-lg@2x.webp 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- WebP (десктоп) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/section-2@1x.webp 1x,
+      img/index/section-2@2x.webp 2x
+    "
+        >
+
+        <!-- JPG fallback (мобильная версия) -->
+        <source
+            srcset="
+      img/index/section-2-lg@1x.jpg 1x,
+      img/index/section-2-lg@2x.jpg 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- Fallback <img> -->
+        <img
+            loading="lazy"
+            src="img/index/section-2@2x.jpg"
+            srcset="
+      img/index/section-2@1x.jpg 1x,
+      img/index/section-2@2x.jpg 2x
+    "
+            class="image section__img"
+            width="1920"
+            height="1020"
+        >
+      </picture>
+
+      <div class="container">
+        <div class="section__wrapper section__wrapper--left">
+          <div class="section__content section-2__content">
+            <h2 class="section__title section__title--yellow">
+              NOTE 50 Pro
+            </h2>
+
+            <p class="section__description section__description--yellow">
+              Performance By Design
+            </p>
+
+
+            <ul  class="section__list">
+              <li>
+                עיצוב ביצועים של מסגרת מתכת עמידה במיוחד ArmorAlloy™
+              </li>
+
+              <li>
+                מצלמת פריסקופ 100X | מצלמת SONY IMX896 OIS Night Master
+              </li>
+
+              <li>
+                טעינה משולבת FastCharge3.0 100W | טעינה אלחוטית MagCharge 50W
+              </li>
+            </ul>
+
+            <a href="#" class="skew-button skew-button--black section-btn section-2__btn">
+              <span class="skew-button__text">בא לי אחד כזה גם</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-3">
+      <picture>
+        <!-- WebP (мобильная версия) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/section-3-lg@1x.webp 1x,
+      img/index/section-3-lg@2x.webp 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- WebP (десктоп) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/section-3@1x.webp 1x,
+      img/index/section-3@2x.webp 2x
+    "
+        >
+
+        <!-- JPG fallback (мобильная версия) -->
+        <source
+            srcset="
+      img/index/section-3-lg@1x.jpg 1x,
+      img/index/section-3-lg@2x.jpg 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- Fallback <img> -->
+        <img
+            loading="lazy"
+            src="img/index/section-3@2x.jpg"
+            srcset="
+      img/index/section-3@1x.jpg 1x,
+      img/index/section-3@2x.jpg 2x
+    "
+            class="image section__img"
+            width="1920"
+            height="1020"
+        >
+      </picture>
+
+      <div class="container">
+        <div class="section__wrapper">
+          <div class="section__content section-3__content">
+            <h2 class="section__title section__title--red">
+              GT 30 Pro
+            </h2>
+
+            <p class="section__description section__description--red">
+              .Outplay the Rest
+            </p>
+
+
+            <ul class="section__list section-3__list">
+              <li>
+                מערכת FPS מלאה לאורך כל היום
+              </li>
+
+              <li>
+                Dimensity 8350 Ultimate 5.5G
+              </li>
+
+              <li>
+                GT Trigger
+              </li>
+            </ul>
+
+            <a href="#" class="skew-button skew-button--black section-btn section-3__btn">
+              <span class="skew-button__text">בא לי אחד כזה גם</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-4">
+      <picture>
+        <!-- WebP (мобильная версия) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/section-4-lg@1x.webp 1x,
+      img/index/section-4-lg@2x.webp 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- WebP (десктоп) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/section-4@1x.webp 1x,
+      img/index/section-4@2x.webp 2x
+    "
+        >
+
+        <!-- JPG fallback (мобильная версия) -->
+        <source
+            srcset="
+      img/index/section-4-lg@1x.jpg 1x,
+      img/index/section-4-lg@2x.jpg 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- Fallback <img> -->
+        <img
+            loading="lazy"
+            src="img/index/section-4@2x.jpg"
+            srcset="
+      img/index/section-4@1x.jpg 1x,
+      img/index/section-4@2x.jpg 2x
+    "
+            class="image section__img"
+            width="1920"
+            height="1020"
+        >
+      </picture>
+
+      <div class="container">
+        <div class="section__wrapper section__wrapper--left">
+          <div class="section__content section-4__content">
+            <h2 class="section__title section__title--pink">
+              HOT 60 Pro
+            </h2>
+
+            <p class="section__description section__description--pink">
+              .Ultra Thin. Ultra Tech
+            </p>
+
+
+            <ul  class="section__list">
+              <li>
+                טלפון בעל מסך תלת-ממדי מעוגל דק ביותר בעולם בגודל 5.95 מ"מ
+              </li>
+
+              <li>
+                טעינה מהירה 45W + סוללה עמידה 5160mAh ל-5 שנים
+              </li>
+
+              <li>
+                בינה מלאכותית של Infinix בנגיעה אחת | שאל הכל
+              </li>
+            </ul>
+
+            <a href="#" class="skew-button skew-button--black section-btn section-4__btn">
+              <span class="skew-button__text">גם אותו</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-5">
+      <picture>
+        <!-- WebP (мобильная версия) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/section-5-lg@1x.webp 1x,
+      img/index/section-5-lg@2x.webp 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- WebP (десктоп) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/section-5@1x.webp 1x,
+      img/index/section-5@2x.webp 2x
+    "
+        >
+
+        <!-- JPG fallback (мобильная версия) -->
+        <source
+            srcset="
+      img/index/section-5-lg@1x.jpg 1x,
+      img/index/section-5-lg@2x.jpg 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- Fallback <img> -->
+        <img
+            loading="lazy"
+            src="img/index/section-5@2x.jpg"
+            srcset="
+      img/index/section-5@1x.jpg 1x,
+      img/index/section-5@2x.jpg 2x
+    "
+            class="image section__img"
+            width="1920"
+            height="1020"
+        >
+      </picture>
+
+      <div class="container">
+        <div class="section__wrapper section-5__wrapper">
+          <div class="section__content section-5__content">
+            <h2 class="section-5__title">
+              מבצע בלעדי
+            </h2>
+
+            <p>
+              הסמארטפונים של אינפיניקס במחיר
+              אטרקטיבי. סוף סוף בישראל.
+            </p>
+
+            <a href="#" class="skew-button skew-button--black section-btn section-5__btn">
+              <span class="skew-button__text">ספר לי על זה</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="swiper-section">
+      <div class="swiper swiper-1">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide swiper-slide-1">
+            <h2 class="screen__title screen__title--mob">
+              הפופולרים<br>
+              ביותר
+            </h2>
+
+            <picture>
+              <!-- WebP (мобильная версия) -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/index/slider-1-lg@1x.webp 1x,
+      img/index/slider-1-lg@2x.webp 2x
+    "
+                  media="(max-width: 768px)"
+              >
+
+              <!-- WebP (десктоп) -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/index/slider-1@1x.webp 1x,
+      img/index/slider-1@2x.webp 2x
+    "
+              >
+
+              <!-- JPG fallback (мобильная версия) -->
+              <source
+                  srcset="
+      img/index/slider-1-lg@1x.jpg 1x,
+      img/index/slider-1-lg@2x.jpg 2x
+    "
+                  media="(max-width: 768px)"
+              >
+
+              <!-- Fallback <img> -->
+              <img
+                  loading="lazy"
+                  src="img/index/slider-1@2x.jpg"
+                  srcset="
+      img/index/slider-1@1x.jpg 1x,
+      img/index/slider-1@2x.jpg 2x
+    "
+                  class="image"
+                  width="1920"
+                  height="1020"
+              >
+            </picture>
+
+            <div class="container">
+              <div class="screen screen-1">
+                <div class="screen__content">
+                  <h2 class="screen__title">
+                    הפופולרים
+                  </h2>
+
+                  <p class="screen__description">
+                    ביותר
+                  </p>
+
+                  <p class="screen__subtitle">
+                    ZERO 40 5G
+                  </p>
+
+                  <div class="screen__text">
+                    <p>
+                      וולוגרפיה קדמית ואחורית ב-4K <br>
+                      יכולות וידאו ProStable<br>
+                      תצוגת AMOLED תלת-ממדית<br>
+                      מעוקלת 144 הרץ
+                    </p>
+                  </div>
+
+                  <a href="#" class="skew-button screen__btn">
+                    <span class="skew-button__text">הזמינו עכשיו</span>
+
+                    <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                      <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide swiper-slide-1">
+            <h2 class="screen__title screen__title--mob">
+              הפופולרים<br>
+              ביותר
+            </h2>
+
+            <picture>
+              <source srcset="img/index/slider-1-lg@2x.jpg" media="(max-width: 768px)">
+              <img loading="lazy" src="img/index/slider-1@2x.jpg" class="image" width="1920" height="1020">
+            </picture>
+
+            <div class="container">
+              <div class="screen screen-1">
+                <div class="screen__content">
+                  <h2 class="screen__title">
+                    הפופולרים
+                  </h2>
+
+                  <p class="screen__description">
+                    ביותר
+                  </p>
+
+                  <p class="screen__subtitle">
+                    ZERO 40 5G
+                  </p>
+
+                  <div class="screen__text">
+                    <p>
+                      וולוגרפיה קדמית ואחורית ב-4K <br>
+                      יכולות וידאו ProStable<br>
+                      תצוגת AMOLED תלת-ממדית<br>
+                      מעוקלת 144 הרץ
+                    </p>
+                  </div>
+
+                  <a href="#" class="skew-button screen__btn">
+                    <span class="skew-button__text">הזמינו עכשיו</span>
+
+                    <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                      <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="swiper-pagination"></div>
+
+          <div class="navigation">
+            <div class="swiper-button swiper-button-next">
+              <svg class="swiper-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </div>
+            <div class="swiper-button swiper-button-prev">
+              <svg class="swiper-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="swiper-section">
+      <div class="swiper swiper-2">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <h2 class="screen__title screen__title--mob">
+              המשתלמים<br>
+              ביותר
+            </h2>
+
+            <picture>
+              <source srcset="img/index/slider-2-lg@2x.jpg" media="(max-width: 768px)">
+              <img loading="lazy" src="img/index/slider-2@2x.jpg" class="image" width="1920" height="1020">
+            </picture>
+
+            <div class="container">
+              <div class="screen screen-1">
+                <div class="screen__content screen__content--left">
+                  <h2 class="screen__title screen__title--orange">
+                    המשתלמים
+                  </h2>
+
+                  <p class="screen__description screen__description--orange">
+                    ביותר
+                  </p>
+
+                  <p class="screen__subtitle">
+                    NOTE 40S
+                  </p>
+
+                  <div class="screen__text">
+                    <p>
+                      וולוגרפיה קדמית ואחורית ב-4K<br>
+                      יכולות וידאו ProStable<br>
+                      תצוגת AMOLED תלת-ממדית<br>
+                      מעוקלת 144 הרץ
+                    </p>
+                  </div>
+
+                  <a href="#" class="skew-button screen__btn screen__btn--orange">
+                    <span class="skew-button__text">הזמינו עכשיו</span>
+
+                    <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                      <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <h2 class="screen__title screen__title--mob">
+              המשתלמים<br>
+              ביותר
+            </h2>
+
+            <picture>
+              <source srcset="img/index/slider-2-lg@2x.jpg" media="(max-width: 768px)">
+              <img loading="lazy" src="img/index/slider-2@2x.jpg" class="image" width="1920" height="1020">
+            </picture>
+
+            <div class="container">
+              <div class="screen screen-1">
+                <div class="screen__content screen__content--left">
+                  <h2 class="screen__title screen__title--orange">
+                    המשתלמים
+                  </h2>
+
+                  <p class="screen__description screen__description--orange">
+                    ביותר
+                  </p>
+
+                  <p class="screen__subtitle">
+                    NOTE 40S
+                  </p>
+
+                  <div class="screen__text">
+                    <p>
+                      וולוגרפיה קדמית ואחורית ב-4K<br>
+                      יכולות וידאו ProStable<br>
+                      תצוגת AMOLED תלת-ממדית<br>
+                      מעוקלת 144 הרץ
+                    </p>
+                  </div>
+
+                  <a href="#" class="skew-button screen__btn screen__btn--orange">
+                    <span class="skew-button__text">הזמינו עכשיו</span>
+
+                    <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                      <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="swiper-pagination"></div>
+
+          <div class="navigation">
+            <div class="swiper-button swiper-button-next">
+              <svg class="swiper-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </div>
+            <div class="swiper-button swiper-button-prev">
+              <svg class="swiper-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="swiper-slide swiper-slide--no-slide bottom-section bottom-section--green">
+      <picture>
+        <!-- WebP (мобильная версия) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/slider-3-lg@1x.webp 1x,
+      img/index/slider-3-lg@2x.webp 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- WebP (десктоп) -->
+        <source
+            type="image/webp"
+            srcset="
+      img/index/slider-3@1x.webp 1x,
+      img/index/slider-3@2x.webp 2x
+    "
+        >
+
+        <!-- JPG fallback (мобильная версия) -->
+        <source
+            srcset="
+      img/index/slider-3-lg@1x.jpg 1x,
+      img/index/slider-3-lg@2x.jpg 2x
+    "
+            media="(max-width: 1024px)"
+        >
+
+        <!-- Fallback <img> -->
+        <img
+            loading="lazy"
+            src="img/index/slider-3@2x.jpg"
+            srcset="
+      img/index/slider-3@1x.jpg 1x,
+      img/index/slider-3@2x.jpg 2x
+    "
+            class="image"
+            width="1920"
+            height="1020"
+        >
+      </picture>
+
+      <div class="container">
+        <div class="screen screen-3">
+          <div class="screen__content screen-3__content">
+            <h2 class="section-5__title screen-3__title">
+              מבצע בלעדי
+            </h2>
+
+            <p class="screen__subtitle">
+              NOTE 50 Pro
+            </p>
+
+            <div class="screen__text">
+              <p>
+                מבצע חודש חסרת תקדים. לרוכשי <br>מכשיר עד סוף חודש
+              </p>
+            </div>
+
+            <div class="screen__text-decor">
+              <p>
+                %
+              </p>
+
+              <p>
+                10
+              </p>
+
+              <p>
+                הנחה
+              </p>
+            </div>
+
+            <a href="#" class="skew-button screen__btn screen-3__btn screen__btn--gray">
+              <span class="skew-button__text">ספר לי על זה</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  @include('partials/footer.html')
+</div>
+</body>
+
+</html>

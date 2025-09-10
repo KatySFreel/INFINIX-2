@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+
+@include('partials/head.html')
+
+<body class="page__body">
+  <div class="site-container">
+    @include('partials/header.html')
+    <main class="main">
+      <section class="temp-offer temp-offer-1 top-section top-section--red">
+        <div class="container">
+          <div class="temp-offer__wrapper">
+            <h2 class="temp-offer__title title title--red temp-offer__title--mob">
+              GT 30 PRO<br>
+              <span>
+                256GB + 8GB RAM
+              </span>
+            </h2>
+            <picture>
+              <!-- WebP -->
+              <source
+                  type="image/webp"
+                  srcset="
+      img/products/p-1-lg@1x.webp 1x,
+      img/products/p-1-lg@2x.webp 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+              <source
+                  type="image/webp"
+                  srcset="
+      img/products/p-1@1x.webp 1x,
+      img/products/p-1@2x.webp 2x
+    "
+              >
+
+              <!-- JPG fallback -->
+              <source
+                  srcset="
+      img/products/p-1-lg@1x.jpg 1x,
+      img/products/p-1-lg@2x.jpg 2x
+    "
+                  media="(max-width: 1024px)"
+              >
+              <img
+                  loading="lazy"
+                  src="img/products/p-1@2x.jpg"
+                  srcset="
+      img/products/p-1@1x.jpg 1x,
+      img/products/p-1@2x.jpg 2x
+    "
+                  class="image temp-offer__img"
+                  width="1920"
+                  height="1020"
+              >
+            </picture>
+
+            <div class="temp-offer__title title title--red  temp-offer__title--desc">
+              <h2>
+                GT 30 PRO
+              </h2>
+            </div>
+
+            <!-- Табы -->
+            <div class="temp-offer__bottom">
+              <div class="tabs-btns">
+                <button type="button" class="tabs-btn tabs-btn--prev btn-reset">
+                  <svg class="tabs-btn__svg" width="13" height="23" viewBox="0 0 13 23">
+                    <use href="img/svg/sprite.svg#arrow-strong" x="0" y="0"></use>
+                  </svg>
+                </button>
+
+                <button type="button" class="tabs-btn tabs-btn--next btn-reset">
+                  <svg class="tabs-btn__svg" width="13" height="23" viewBox="0 0 13 23">
+                    <use href="img/svg/sprite.svg#arrow-strong" x="0" y="0"></use>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="tabs product__tabs">
+                <button class="tab tab--red btn-reset skew-button active" data-tab="overview">
+                  <span class="skew-button__text">פרטים כלליים</span>
+                </button>
+                <button class="tab tab--red btn-reset skew-button" data-tab="specs">
+                  <span class="skew-button__text">מפרט טכני</span>
+                </button>
+                <button class="tab tab--red btn-reset skew-button" data-tab="more">
+                  <span class="skew-button__text">מידע נוסף</span>
+                </button>
+              </div>
+
+              <!-- Табы контент -->
+              <div class="tabs__content temp-offer__tabs-content">
+                <div class="tab-content active" id="overview">
+                  <p>
+                    עיצוב ביצועים של מסגרת מתכת עמידה במיוחד ArmorAlloy™<br><br>
+
+                    מצלמת פריסקופ 100X | מצלמת SONY IMX896 OIS Night Master<br><br>
+
+                    טעינה משולבת FastCharge3.0 100W | טעינה אלחוטית MagCharge 50W
+                  </p>
+                </div>
+                <div class="tab-content" id="specs">
+                  <p>
+                    אודיפו בלאסטיק מונופץ קליר, בנפת נפקט למסון בלרק - וענוף לפרומי בלוף קינץ תתיח לרעח.
+                  </p>
+                </div>
+                <div class="tab-content" id="more">
+                  <p>
+                    עמחליף קולורס מונפרד אדנדום סילקוף, מרגשי ומרגשח. עמחליף קולורס מונפרד אדנדום סילקוף, מרגשי ומרגשח.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <a href="#" class="skew-button skew-button--black temp-offer__btn temp-offer__btn--red">
+              <span class="skew-button__text">הוספת לסל</span>
+
+              <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="video">
+        <picture>
+          <!-- WebP -->
+          <source
+              type="image/webp"
+              srcset="
+      img/products/p-off@1x.webp 1x,
+      img/products/p-off@2x.webp 2x
+    "
+              media="(max-width: 1024px)"
+          >
+
+          <!-- JPG fallback -->
+          <source
+              srcset="
+      img/products/p-off@1x.jpg 1x,
+      img/products/p-off@2x.jpg 2x
+    "
+              media="(max-width: 1024px)"
+          >
+          <img
+              loading="lazy"
+              src="img/products/p-1@2x.jpg"
+              srcset="
+      img/products/p-off@1x.jpg 1x,
+      img/products/p-off@2x.jpg 2x
+    "
+              class="image video__img"
+              width="1920"
+              height="1020"
+          >
+        </picture>
+
+        <div class="container">
+          <div class="video__wrapper">
+            <iframe src="https://www.youtube.com/embed/jfKfPfyJRdk?si=WuXpFcW6AhBSpAyy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="section temp-section-bottom bottom-section bottom-section--red">
+        <h2 class="temp-offer__title title title--red temp-offer__title--mob">
+          GT 30 Pro<br>
+          <span>
+                Outplay the Rest.
+              </span>
+        </h2>
+
+        <picture>
+          <!-- WebP (мобильная версия) -->
+          <source
+              type="image/webp"
+              srcset="
+      img/products/t1-lg@1x.webp 1x,
+      img/products/t1-lg@2x.webp 2x
+    "
+              media="(max-width: 1024px)"
+          >
+
+          <!-- WebP (десктоп) -->
+          <source
+              type="image/webp"
+              srcset="
+      img/index/section-3@1x.webp 1x,
+      img/index/section-3@2x.webp 2x
+    "
+          >
+
+          <!-- JPG fallback (мобильная версия) -->
+          <source
+              srcset="
+      img/products/t1-lg@1x.jpg 1x,
+      img/products/t1-lg@2x.jpg 2x
+    "
+              media="(max-width: 1024px)"
+          >
+
+          <!-- Fallback <img> -->
+          <img
+              loading="lazy"
+              src="img/products/t1-lg@2x.jpg"
+              srcset="
+      img/index/section-3-lg@1x.jpg 1x,
+      img/index/section-3-lg@2x.jpg 2x
+    "
+              class="image temp-section__img "
+              width="1920"
+              height="1020"
+          >
+        </picture>
+
+        <div class="container">
+          <div class="section__wrapper">
+            <div class="section__content temp-section-bottom__content">
+              <h2 class="section__title section__title--red">
+                GT 30 Pro
+              </h2>
+
+              <p class="section__description section__description--red">
+                .Outplay the Rest
+              </p>
+
+
+              <ul class="section__list temp-section-bottom__list">
+                <li>
+                  מערכת FPS מלאה לאורך כל היום
+                </li>
+
+                <li>
+                  Dimensity 8350 Ultimate 5.5G
+                </li>
+
+                <li>
+                  GT Trigger
+                </li>
+              </ul>
+
+              <div class="temp-section__desc">
+                <p>
+                  עיצוב ביצועים של מסגרת מתכת עמידה במיוחד ArmorAlloy™ מצלמת פריסקופ 100X | מצלמת SONY IMX896 OIS Night Master
+                  טעינה משולבת FastCharge3.0 100W | טעינה אלחוטית MagCharge 50W
+                </p>
+              </div>
+
+              <a href="#" class="skew-button skew-button--black temp-offer__btn temp-offer__btn--red">
+                <span class="skew-button__text">הוספת לסל</span>
+
+                <svg class="skew-button__icon" viewBox="0 0 32 32" width="32" height="32">
+                  <use href="img/svg/sprite.svg#arrow-btn" x="0" y="0"></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    @include('partials/footer.html')
+  </div>
+</body>
+
+</html>

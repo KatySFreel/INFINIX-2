@@ -1,0 +1,116 @@
+.payment {
+  padding-top: 114px;
+  padding-bottom: 211px;
+  overflow: hidden;
+  position: relative;
+
+  @include xxl {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+
+  @include lg {
+    padding-top: 20px;
+    padding-bottom: 88px;
+
+  }
+}
+
+.payment__title {
+  margin-bottom: 30px;
+
+  h2 {
+    background: linear-gradient(84deg, #FF6BF0 11.56%, #FF1FE9 39.7%, #AE1A9F 71%, #FF1FE9 89.23%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  &.title--pink:after {
+    background: linear-gradient(90deg, #FF1FE9 0%, #C024B1 62.02%, #FF1FE9 100%);
+    box-shadow: 10px 10px 20px 0 #FF1FE9;
+  }
+}
+
+.payment__wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+.cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 60px;
+}
+
+.payment__card {
+  border: none;
+}
+
+.checkout-form {
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.checkout-form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px 65px;
+
+  @include lg {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.checkout-form__field {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-form__field label {
+  font-family: 'SpoilerRegular', sans-serif;
+  color: #fff;
+  font-size: 24px;
+  margin-bottom: 10px;
+
+  span {
+    color: #FF1FE9;
+  }
+}
+
+.checkout-form__field input {
+  background: transparent;
+  border: none;
+  font-family: 'SpoilerRegular', sans-serif;
+  border-bottom: 1px solid #fff;
+  padding: 8px 4px;
+  font-size: 24px;
+  color: #fff;
+  outline: none;
+}
+
+.checkout-form__field input::placeholder {
+  color: #aaa;
+}
+
+.checkout-form__submit {
+  margin-top: 60px;
+
+  @include lg {
+    margin-top: 50px;
+  }
+
+  .skew-button {
+    width: 234px;
+    font-size: 28px;
+    margin-right: auto;
+
+    &::before {
+      background: #fff;
+    }
+  }
+}
